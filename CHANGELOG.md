@@ -1,4 +1,4 @@
-﻿# История изменений KleverX
+# История изменений KleverX
 
 Готовые сборки — в [релизах](https://github.com/daniloff-vladimir/kleverx-releases/releases). Приложение обновляется само.
 
